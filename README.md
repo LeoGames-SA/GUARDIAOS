@@ -31,3 +31,7 @@ Build: `npm run build && npm run preview`. Comprobaciones: `npm run check` (tipo
 `src/content/cases/` (ver `docs/CASOS.md` y la skill `.claude/skills/diseno-de-casos`). Arquitectura y reglas en `CLAUDE.md`.
 
 Documentación: `docs/PROGRESS.md` (estado), `docs/CASOS.md`, `docs/ARTE.md`, `docs/DECISIONES.md`, `docs/ROADMAP.md`, `docs/capturas/`.
+
+## Licencia
+
+Este proyecto se distribuye bajo la licencia MIT. Consultá el archivo [LICENSE](LICENSE) para ver los términos completos.
